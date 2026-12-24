@@ -84,6 +84,7 @@
 				<string>00000000000000000000065E</string>
 				<string>0000000000000000000006A4</string>
 				<string>000000000000000000000708</string>
+				<string>000000000000000000000801</string>
 			</array>
 			<key>path</key>
 			<string>Replay</string>
@@ -176,7 +177,9 @@
 			<key>buildActionMask</key>
 			<string>2147483647</string>
 			<key>files</key>
-			<array/>
+			<array>
+				<string>000000000000000000000802</string>
+			</array>
 			<key>runOnlyForDeploymentPostprocessing</key>
 			<string>0</string>
 		</dict>
@@ -362,6 +365,8 @@
 				<string>YES</string>
 				<key>SWIFT_ACTIVE_COMPILATION_CONDITIONS</key>
 				<string>DEBUG $(inherited)</string>
+				<key>ASSETCATALOG_COMPILER_APPICON_NAME</key>
+				<string>AppIcon</string>
 			</dict>
 			<key>name</key>
 			<string>Debug</string>
@@ -414,6 +419,8 @@
 				<string>dwarf-with-dsym</string>
 				<key>SUPPORTED_PLATFORMS</key>
 				<string>iphoneos iphonesimulator</string>
+				<key>ASSETCATALOG_COMPILER_APPICON_NAME</key>
+				<string>AppIcon</string>
 			</dict>
 			<key>name</key>
 			<string>Release</string>
@@ -1149,6 +1156,24 @@
 			<string>PBXBuildFile</string>
 			<key>fileRef</key>
 			<string>000000000000000000000712</string>
+		</dict>
+		<key>000000000000000000000801</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>folder.assetcatalog</string>
+			<key>path</key>
+			<string>Assets.xcassets</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>000000000000000000000802</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>000000000000000000000801</string>
 		</dict>
 	</dict>
 	<key>rootObject</key>
